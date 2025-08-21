@@ -93,7 +93,7 @@ class HomePage extends StatelessWidget {
                     },
                   ),
                   PlantCard(
-                    image: 'assets/images/zanzibar_gem.jpg',
+                    image: 'assets/image/zanzibar_gem.jpg',
                     title: 'Zanzibar Gem',
                     price: '\$25',
                   ),
